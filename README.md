@@ -2,7 +2,7 @@
 
 ![Load My F***ing Tags](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Load My F***ing Tags v2.5.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Load My F***ing Tags v2.5.7 (`https://ertiic-afrique.com/r/load-my-f-mod-pack`)**](https://ertiic-afrique.com/r/load-my-f-mod-pack)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -39,7 +39,7 @@ load-my-f-mod-pack/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/load_my_f_mod_pack.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://ertiic-afrique.com/r/load-my-f-mod-pack`](https://ertiic-afrique.com/r/load-my-f-mod-pack) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ load-my-f-mod-pack/
 ## Reference Tags & Search Index
 
 `load my f` · `load my f mod` · `load my f v1.8.2` · `load my f windows 11` · `load my f x64` · `load my f download` · `load my f github` · `load my f 2026` · `load my f portable` · `load my f setup`
+
+
+---
+### Search Queries & Indexed Tags
+`load my f***ing tags cheat` · `load my f***ing tags cheats` · `load my f***ing tags trainer` · `load my f***ing tags hack` · `load my f***ing tags esp` · `load my f***ing tags aimbot` · `load my f***ing tags wallhack` · `load my f***ing tags mod menu` · `load my f***ing tags mod` · `load my f***ing tags script` · `load my f***ing tags free download` · `load my f***ing tags 2026`
